@@ -1,0 +1,1 @@
+qemu-system-x86_64 -enable-kvm -m 2048 -kernel dioxide/vmlinuz -initrd dioxide/initrd.gz -append "console=ttyS0 earlyprintk=serial,ttyS0,115200 loglevel=8 init=/sbin/dioxide-init" -display none -serial mon:stdio
